@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Huang Peng 的个人网站。我研究生命如何重新生长，也把脑子里那些不安分的想法做出来。" />
+    <meta name="theme-color" content="#f1eadf" data-theme-color />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:title" content="Huang Peng — Science-trained. Curious by default." />
+    <meta property="og:description" content="I don't want to make life too narrow." />
+    <meta property="og:image" content="assets/images/field-notes-selected/01-qinghai.webp" />
+    <title>Huang Peng — Science-trained. Curious by default.</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <script>
+      (() => {
+        const saved = localStorage.getItem("guatou-alive-theme");
+        const preferred = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        document.documentElement.dataset.theme = saved || preferred;
+      })();
+    </script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">跳到正文</a>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="cursor" data-cursor aria-hidden="true"><span>VIEW</span></div>
+    <div class="scroll-progress" data-scroll-progress aria-hidden="true"></div>
+
+    <header class="site-header" data-header>
+      <a class="site-mark" href="#top" aria-label="返回首页">
+        <span>GP</span>
+        <small>HUANG PENG</small>
+      </a>
+      <nav class="desktop-nav" aria-label="主要导航">
+        <a href="#about">About</a>
+        <a href="#science">Science</a>
+        <a href="#built">Built</a>
+        <a href="#life">Life</a>
+        <a href="#now">Now</a>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-button" type="button" data-theme-toggle aria-label="切换白天与夜间模式">
+          <span data-theme-label>夜间</span><i aria-hidden="true"></i>
+        </button>
+        <button class="menu-button" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-menu">
+          <span>MENU</span><i></i><i></i>
+        </button>
+      </div>
+    </header>
+
+    <aside class="mobile-menu" id="mobile-menu" data-mobile-menu aria-hidden="true">
+      <div class="mobile-menu-inner">
+        <p>GUATOU / 黄鹏</p>
+        <nav aria-label="移动端导航">
+          <a href="#about"><small>01</small>About</a>
+          <a href="#science"><small>02</small>Science</a>
+          <a href="#built"><small>03</small>Things I Built</a>
+          <a href="#life"><small>04</small>Life Outside the CV</a>
+          <a href="#writing"><small>05</small>Writing</a>
+          <a href="#index"><small>06</small>The Guatou Index</a>
+          <a href="#now"><small>07</small>Now</a>
+        </nav>
+      </div>
+    </aside>
+
+    <main id="main">
+      <section class="hero" id="top" data-section="00">
+        <div class="hero-photo hero-photo-main" data-parallax="0.055">
+          <img src="assets/images/field-notes-selected/01-qinghai.webp" alt="青海山水摄影作品" />
+          <span>QINGHAI · FIELD NOTE 01</span>
+        </div>
+        <div class="hero-photo hero-photo-small" data-parallax="-0.035">
+          <img src="assets/images/field-notes-selected/11-hong-kong-united.webp" alt="香港曼联比赛摄影作品" />
+        </div>
+
+        <div class="hero-title" aria-label="Huang Peng">
+          <span class="title-line" data-hero-line>HUANG</span>
+          <span class="title-line title-line-offset" data-hero-line>PENG</span>
+        </div>
+
+        <div class="hero-copy" data-reveal>
+          <p class="hero-alias">Guatou / 黄鹏</p>
+          <p class="hero-kicker">Science-trained. Curious by default.</p>
+          <div class="hero-intro">
+            <p>我研究生命如何重新生长，也把脑子里那些不安分的想法做出来。</p>
+            <p>实验室之外，我拍城市、海、陌生人和球场，写下一些路上的故事，也总忍不住去看看——</p>
+            <p><strong>还有没有另一种可能。</strong></p>
+          </div>
+        </div>
+
+        <div class="hero-tags" aria-label="关键词">
+          <span>Basic Medicine</span><span>Multi-omics</span><span>AI</span><span>Products</span><span>Photography</span><span>Manchester United</span>
+        </div>
+
+        <div class="hero-manifesto">
+          <p>I don't want to make life too narrow.</p>
+          <strong>我不想把人生过窄。</strong>
+        </div>
+
+        <a class="scroll-cue" href="#about" aria-label="向下阅读">
+          <span>SCROLL TO MEET ME</span><i>↓</i>
+        </a>
+      </section>
+
+      <section class="section about" id="about" data-section="01">
+        <div class="section-label" data-reveal><span>01</span><p>ABOUT</p></div>
+        <div class="about-layout">
+          <header class="about-heading" data-reveal>
+            <p class="overline">THIS IS NOT A JOB TITLE</p>
+            <h2>我不是很擅长用一个职业定义自己。</h2>
+          </header>
+          <div class="about-copy">
+            <p data-reveal>现在的我，是深圳大学基础医学硕士。</p>
+            <p data-reveal>大部分工作围绕肝再生、代谢疾病、多组学、单细胞与空间转录组展开。科研训练让我习惯面对复杂问题，拆开它、验证它，也学会尊重不知道的部分。</p>
+            <p class="pull-quote" data-reveal>但如果只看我的 CV，你大概只认识了我一半。</p>
+            <p data-reveal>我也喜欢 AI，喜欢从零开始做东西。</p>
+            <p data-reveal>hseek、InkFlow，以及大大小小没有走到最后的想法，让我发现自己真正享受的并不只是“知道答案”，而是把一个模糊念头一点点变成真实存在的东西。</p>
+            <p data-reveal>剩下的时间，我喜欢往外跑。</p>
+            <p data-reveal>看足球，拍照，旅行，逛陌生城市，看云、海、街道和路边的人。有时候也写东西。</p>
+            <p class="about-ending" data-reveal>我可能只是很舍不得错过这个世界。</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section science" id="science" data-section="02">
+        <div class="science-grid" aria-hidden="true"></div>
+        <div class="section-label light" data-reveal><span>02</span><p>SCIENCE</p></div>
+        <div class="science-layout">
+          <div class="science-copy">
+            <p class="overline" data-reveal>WHERE I STARTED</p>
+            <h2 data-reveal>我从实验室<br />出发。</h2>
+            <p data-reveal>我研究过代谢疾病，也正在研究肝脏如何在损伤之后重新生长。</p>
+            <p data-reveal>动物模型、湿实验、蛋白组、代谢组、单细胞、空间转录组……</p>
+            <p data-reveal>这些经历让我看到生命系统远比课本复杂，也让我逐渐从单个实验结果走向更大的问题：</p>
+            <blockquote data-reveal>不同尺度的信息，究竟怎样才能拼成一个完整的故事？</blockquote>
+            <p data-reveal>这也是我后来越来越靠近数据、AI 和转化医学的原因。</p>
+          </div>
+
+          <div class="science-orbit" data-orbit data-reveal aria-label="研究领域">
+            <div class="orbit-core"><span>SCIENCE</span><small>evidence / scale / story</small></div>
+            <div class="orbit-ring orbit-ring-one"></div>
+            <div class="orbit-ring orbit-ring-two"></div>
+            <div class="orbit-ring orbit-ring-three"></div>
+            <span class="orbit-tag tag-one">Liver regeneration</span>
+            <span class="orbit-tag tag-two">Metabolism</span>
+            <span class="orbit-tag tag-three">Single-cell</span>
+            <span class="orbit-tag tag-four">Spatial transcriptomics</span>
+            <span class="orbit-tag tag-five">Multi-omics</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section built" id="built" data-section="03">
+        <div class="section-label" data-reveal><span>03</span><p>THINGS I BUILT</p></div>
+        <header class="built-heading" data-reveal>
+          <p class="overline">IDEAS SHOULD LEAVE THE HEAD</p>
+          <h2>有些想法，我不想只让它们留在脑子里。</h2>
+        </header>
+
+        <div class="project-stack">
+          <article class="project-card project-hseek" data-project data-reveal>
+            <div class="project-number">01</div>
+            <div class="project-meta"><span>SOCIAL EXPERIMENT</span><span>0 → 1</span></div>
+            <h3>hseek.cn</h3>
+            <div class="project-copy">
+              <p>一个关于校园关系与数字社会化的实验。</p>
+              <p>我尝试从真实的社交需求出发，设计人物、匹配逻辑和产品体验。</p>
+              <p>它没有成为一家伟大的公司。</p>
+              <p>但它让我第一次发现：</p>
+              <strong>从 0 到 1 做出一个东西，真的很好玩。</strong>
+            </div>
+            <div class="project-sketch" aria-hidden="true">
+              <span class="sketch-person person-a">YOU</span>
+              <span class="sketch-person person-b">?</span>
+              <span class="sketch-line"></span>
+              <span class="sketch-note">MATCH / MEET / MAYBE</span>
+            </div>
+          </article>
+
+          <article class="project-card project-ink" data-project data-reveal>
+            <div class="project-number">02</div>
+            <div class="project-meta"><span>AI × INFORMATION</span><span>EXPERIMENT</span></div>
+            <h3>InkFlow</h3>
+            <div class="project-copy">
+              <p>一次关于 AI 与信息的实验。</p>
+              <p>当信息越来越多，我开始思考：</p>
+              <strong>能不能让 AI 帮人减少噪音，而不是制造更多噪音？</strong>
+              <p>于是我尝试重新组织科技、商业与新闻信息，让阅读重新拥有一点秩序和期待感。</p>
+            </div>
+            <div class="ink-stream" aria-hidden="true">
+              <span>TECH</span><span>BUSINESS</span><span>NEWS</span><span>SIGNAL</span><span>NOISE</span><span>ORDER</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section life" id="life" data-section="04">
+        <div class="section-label light" data-reveal><span>04</span><p>LIFE OUTSIDE THE CV</p></div>
+        <div class="life-intro">
+          <div data-reveal>
+            <p class="overline">GO OUTSIDE</p>
+            <h2>认真做事，<br />也认真去玩。</h2>
+          </div>
+          <div class="life-copy" data-reveal>
+            <p class="life-big">我真的很爱玩。</p>
+            <p>但“玩”对我来说并不是逃离正事。</p>
+            <p>很多时候，它是我认识世界的方法。</p>
+            <p>我喜欢坐在车窗边看城市往后退。</p>
+            <p>喜欢海、黄昏、下雨后的街道。</p>
+            <p>喜欢球场里几万人同时欢呼的声音。</p>
+            <p>喜欢陌生城市里一些没有名字的小地方。</p>
+            <p>喜欢小狗、猫、云和偶然经过的人。</p>
+            <p>也喜欢拍下来。</p>
+          </div>
+        </div>
+
+        <div class="life-cards">
+          <article class="life-card photography" data-reveal>
+            <span>01</span><h3>Photography</h3>
+            <p>我拍的往往不是“景点”。</p>
+            <p>我更喜欢那些普通到很容易被忽略的瞬间。</p>
+          </article>
+          <article class="life-card united" data-reveal>
+            <span>02</span><h3>Manchester United</h3>
+            <strong>输球也看。下一场继续。</strong>
+            <p>足球大概是少数能让我非常不理性的东西。</p>
+          </article>
+          <article class="life-card travel" data-reveal>
+            <span>03</span><h3>Travel</h3>
+            <p>我不太喜欢收集景点。</p>
+            <p>我更喜欢收集城市留下来的感觉。</p>
+          </article>
+        </div>
+
+        <div class="filmstrip-head" data-reveal>
+          <p>FIELD NOTES · 16 FRAMES</p>
+          <p>拖动观看 / 点击放大 <span>→</span></p>
+        </div>
+        <div class="filmstrip" data-filmstrip tabindex="0" aria-label="摄影作品，可横向拖动">
+          <figure data-photo data-location="QINGHAI"><img src="assets/images/field-notes-selected/01-qinghai.webp" alt="青海摄影作品" draggable="false" /><figcaption>01 / QINGHAI</figcaption></figure>
+          <figure data-photo data-location="SHENZHEN"><img src="assets/images/field-notes-selected/02-shenzhen.webp" alt="深圳摄影作品" draggable="false" /><figcaption>02 / SHENZHEN</figcaption></figure>
+          <figure data-photo data-location="QUANZHOU"><img src="assets/images/field-notes-selected/03-quanzhou.webp" alt="泉州摄影作品" draggable="false" /><figcaption>03 / QUANZHOU</figcaption></figure>
+          <figure data-photo data-location="XIAMEN"><img src="assets/images/field-notes-selected/04-xiamen.webp" alt="厦门摄影作品" draggable="false" /><figcaption>04 / XIAMEN</figcaption></figure>
+          <figure data-photo data-location="XIAMEN"><img src="assets/images/field-notes-selected/05-xiamen-portrait.webp" alt="厦门摄影作品" draggable="false" /><figcaption>05 / XIAMEN</figcaption></figure>
+          <figure data-photo data-location="HARBIN"><img src="assets/images/field-notes-selected/06-harbin.webp" alt="哈尔滨摄影作品" draggable="false" /><figcaption>06 / HARBIN</figcaption></figure>
+          <figure data-photo data-location="OSAKA"><img src="assets/images/field-notes-selected/07-osaka-expo.webp" alt="大阪摄影作品" draggable="false" /><figcaption>07 / OSAKA</figcaption></figure>
+          <figure data-photo data-location="SHANGHAI"><img src="assets/images/field-notes-selected/08-shanghai.webp" alt="上海摄影作品" draggable="false" /><figcaption>08 / SHANGHAI</figcaption></figure>
+          <figure data-photo data-location="SHANGHAI"><img src="assets/images/field-notes-selected/09-shanghai-night.webp" alt="上海摄影作品" draggable="false" /><figcaption>09 / SHANGHAI</figcaption></figure>
+          <figure data-photo data-location="SHANWEI"><img src="assets/images/field-notes-selected/10-shanwei.webp" alt="汕尾摄影作品" draggable="false" /><figcaption>10 / SHANWEI</figcaption></figure>
+          <figure data-photo data-location="HONG KONG"><img src="assets/images/field-notes-selected/11-hong-kong-united.webp" alt="香港曼联比赛摄影作品" draggable="false" /><figcaption>11 / HONG KONG</figcaption></figure>
+          <figure data-photo data-location="MACAU"><img src="assets/images/field-notes-selected/12-macau.webp" alt="澳门摄影作品" draggable="false" /><figcaption>12 / MACAU</figcaption></figure>
+          <figure data-photo data-location="ZHUHAI"><img src="assets/images/field-notes-selected/13-zhuhai.webp" alt="珠海摄影作品" draggable="false" /><figcaption>13 / ZHUHAI</figcaption></figure>
+          <figure data-photo data-location="WUHAN"><img src="assets/images/field-notes-selected/14-wuhan.webp" alt="武汉摄影作品" draggable="false" /><figcaption>14 / WUHAN</figcaption></figure>
+          <figure data-photo data-location="KOKURA"><img src="assets/images/field-notes-selected/15-kokura.webp" alt="日本小仓摄影作品" draggable="false" /><figcaption>15 / KOKURA</figcaption></figure>
+          <figure data-photo data-location="KUALA LUMPUR"><img src="assets/images/field-notes-selected/16-kuala-lumpur.webp" alt="吉隆坡摄影作品" draggable="false" /><figcaption>16 / KUALA LUMPUR</figcaption></figure>
+        </div>
+      </section>
+
+      <section class="section writing" id="writing" data-section="05">
+        <div class="section-label" data-reveal><span>05</span><p>WRITING</p></div>
+        <div class="writing-layout">
+          <div class="writing-title" data-reveal>
+            <p class="overline">NOTES FROM THE ROAD</p>
+            <h2>Notes<br />from the <em>road.</em></h2>
+          </div>
+          <article class="writing-card" data-reveal>
+            <div class="writing-card-top"><span>01</span><span>TRAVEL NOTE</span></div>
+            <h3>汉中记忆</h3>
+            <blockquote>“雨水打湿街道……这雨水像是喝了梯田上的茶。”</blockquote>
+            <p>有些地方离开以后，反而会越来越清楚。</p>
+            <p>我偶尔写下旅行、城市、人，以及当时还没来得及想明白的事情。</p>
+            <a href="hanzhong.html">Read <span>→</span></a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section guatou-index" id="index" data-section="06">
+        <div class="section-label" data-reveal><span>06</span><p>THE GUATOU INDEX</p></div>
+        <header class="index-heading" data-reveal>
+          <h2>THE GUATOU<br /><em>INDEX</em></h2>
+          <p>一些不适合写进 CV，但很像我的东西。</p>
+        </header>
+        <div class="index-list">
+          <article data-index-item data-reveal><span>01</span><h3>ENFP</h3><p>脑子经常同时开很多窗口。</p><small>↗</small></article>
+          <article data-index-item data-reveal><span>02</span><h3>Curiosity</h3><p>很容易突然对一个东西上头，然后开始研究它。</p><small>↗</small></article>
+          <article data-index-item data-reveal><span>03</span><h3>Possibilities</h3><p>我最常问的问题之一可能是：<br />“还有没有别的路？”</p><small>↗</small></article>
+          <article data-index-item data-reveal><span>04</span><h3>Making things</h3><p>比起只讨论一个想法，我更喜欢试着把它做出来。</p><small>↗</small></article>
+          <article data-index-item data-reveal><span>05</span><h3>Places</h3><p>喜欢城市、道路、海、车窗和移动中的世界。</p><small>↗</small></article>
+          <article class="index-united" data-index-item data-reveal><span>06</span><h3>Football</h3><p>Manchester United.<br />Glory, pain, hope, repeat.</p><small>↗</small></article>
+          <article data-index-item data-reveal><span>07</span><h3>Stories</h3><p>我喜欢把复杂的东西讲明白，也喜欢给普通的东西找到故事。</p><small>↗</small></article>
+        </div>
+      </section>
+
+      <section class="section now" id="now" data-section="07">
+        <div class="now-photo" data-parallax="0.025" aria-hidden="true">
+          <img src="assets/images/field-notes-selected/02-shenzhen.webp" alt="" />
+        </div>
+        <div class="section-label light" data-reveal><span>07</span><p>NOW</p></div>
+        <div class="now-layout">
+          <header data-reveal><p class="overline">CURRENTLY</p><h2>Right now,<br />I'm...</h2></header>
+          <ul>
+            <li data-reveal><span>01</span>研究肝再生与多组学。</li>
+            <li data-reveal><span>02</span>学习如何把 AI 真正变成生产力，而不只是聊天工具。</li>
+            <li data-reveal><span>03</span>探索 Science × Industry × Business 之间的可能。</li>
+            <li data-reveal><span>04</span>做这个网站。</li>
+            <li data-reveal><span>05</span>拍更多照片。</li>
+            <li data-reveal><span>06</span>努力把生活过得宽一点。</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="ending" id="contact" data-section="08">
+        <div class="ending-photo" aria-hidden="true"><img src="assets/images/field-notes-selected/10-shanwei.webp" alt="" /></div>
+        <div class="ending-content">
+          <div class="ending-copy" data-reveal>
+            <p>我不知道十年以后会在哪里。</p>
+            <p>可能在药企。</p>
+            <p>可能在做自己的项目。</p>
+            <p>可能去了另一个国家。</p>
+            <p>也可能做着现在完全想不到的事情。</p>
+            <p>但有一件事，我希望不要变：</p>
+          </div>
+          <h2 data-reveal><span>Stay curious.</span><span>Stay alive.</span><em>Don't make life too narrow.</em></h2>
+          <div class="say-hi" data-reveal>
+            <p>如果你也对 science、AI、产品、城市、摄影或者足球感兴趣——</p>
+            <a href="mailto:guatouhuang@gmail.com">Say hi.<span>↗</span></a>
+          </div>
+        </div>
+        <footer>
+          <span>HUANG PENG / 黄鹏</span>
+          <div><a href="assets/Huang-Peng-CV.pdf" target="_blank" rel="noreferrer">CV ↗</a><a href="mailto:guatouhuang@gmail.com">EMAIL ↗</a><a href="tel:+8619006653760">PHONE ↗</a></div>
+          <span>SHENZHEN · <span data-year></span></span>
+        </footer>
+      </section>
+    </main>
+
+    <dialog class="lightbox" data-lightbox aria-label="摄影作品预览">
+      <button type="button" class="lightbox-close" data-lightbox-close aria-label="关闭">×</button>
+      <button type="button" class="lightbox-nav prev" data-lightbox-prev aria-label="上一张">←</button>
+      <figure><img data-lightbox-image alt="" /><figcaption data-lightbox-caption></figcaption></figure>
+      <button type="button" class="lightbox-nav next" data-lightbox-next aria-label="下一张">→</button>
+    </dialog>
+
+    <script src="script.js"></script>
+  </body>
+</html>
